@@ -1,9 +1,9 @@
 {
-  "id": "/al-sham-receipt-monitor-v6/",
+  "id": "./",
   "name": "Al Sham Receipt Monitor V6",
   "short_name": "Receipt Monitor",
-  "start_url": "/al-sham-receipt-monitor-v6/",
-  "scope": "/al-sham-receipt-monitor-v6/",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f4f6fa",
   "theme_color": "#142b70",
